@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorando el Espacio</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color:#050816;
+            color:white;
+            line-height:1.6;
+        }
+
+        header{
+            background:url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80') center/cover;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:4rem;
+            background:rgba(0,0,0,0.6);
+            padding:20px;
+            border-radius:10px;
+        }
+
+        section{
+            padding:50px 10%;
+        }
+
+        .galeria{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:#10182b;
+            border-radius:10px;
+            overflow:hidden;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:15px;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#0a1020;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Explorando el Espacio</h1>
+    </header>
+
+    <section>
+        <h2>El Universo</h2>
+        <p>
+            El espacio es una vasta extensión llena de galaxias, estrellas,
+            planetas y fenómenos sorprendentes. La exploración espacial ha
+            permitido a la humanidad comprender mejor nuestro lugar en el cosmos.
+        </p>
+    </section>
+
+    <section>
+        <h2>Galería Espacial</h2>
+
+        <div class="galeria">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80" alt="Tierra desde el espacio">
+                <div class="card-content">
+                    <h3>La Tierra</h3>
+                    <p>Nuestro hogar visto desde el espacio.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Galaxia">
+                <div class="card-content">
+                    <h3>Galaxias</h3>
+                    <p>Enormes conjuntos de estrellas y sistemas planetarios.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=1200&q=80" alt="Nebulosa">
+                <div class="card-content">
+                    <h3>Nebulosas</h3>
+                    <p>Nubes de gas y polvo donde nacen nuevas estrellas.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Explorando el Espacio</p>
+    </footer>
+
+</body>
+</html>
